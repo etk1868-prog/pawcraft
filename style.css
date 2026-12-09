@@ -652,3 +652,43 @@ border-radius:28px!important;
   .pc-holiday .pc-actions .btn{white-space:normal;text-align:center}
 }
 @media(max-width:360px){.site-header .brand{font-size:23px}.site-header .brand small{font-size:8px;letter-spacing:.04em}}
+
+/* New Year: one photographic banner, no separate image row */
+#new-year .pc-holiday-overlay{
+  position:relative;isolation:isolate;display:flex;align-items:center;
+  min-height:520px;overflow:hidden;background:#352b24;color:#fff9f0;
+}
+#new-year .pc-holiday-overlay .pc-holiday-media{
+  position:absolute;inset:0;display:block;z-index:-2;
+  width:100%;height:100%;min-height:0;background:#352b24;pointer-events:none;
+}
+#new-year .pc-holiday-overlay .pc-holiday-media img{
+  display:block;width:100%;height:100%!important;max-height:none!important;
+  object-fit:cover!important;object-position:center 48%;cursor:default;
+}
+#new-year .pc-holiday-overlay::before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:linear-gradient(90deg,rgba(32,23,18,.91) 0%,rgba(32,23,18,.83) 30%,rgba(32,23,18,.57) 56%,rgba(32,23,18,.12) 100%);
+}
+#new-year .pc-holiday-overlay .pc-holiday-copy{
+  width:min(660px,100%);position:relative;z-index:1;align-self:center;
+  padding:clamp(28px,5vw,62px);box-sizing:border-box;
+}
+#new-year .pc-holiday-kicker{color:#f0d7bc;text-shadow:0 1px 5px #261c16}
+#new-year .pc-holiday-overlay h2{color:#fff9f0;text-shadow:0 2px 8px #261c1666;font-size:clamp(30px,3.8vw,51px);line-height:1.10}
+#new-year .pc-holiday-overlay .pc-holiday-copy>p{color:#fff6ec;text-shadow:0 1px 4px #261c16}
+#new-year .pc-holiday-overlay .pc-holiday-price{color:#f8dfc1;text-shadow:0 1px 5px #261c16}
+#new-year .pc-holiday-overlay .pc-holiday-primary{background:var(--accent)!important;border-color:var(--accent)!important;color:#fff!important}
+#new-year .pc-holiday-overlay .pc-holiday-secondary{background:rgba(35,25,20,.36)!important;color:#fff9f0!important;border-color:#e9d8c8!important}
+#new-year .pc-holiday-overlay .pc-holiday-note{color:#f5e8dc}
+@media(max-width:760px){
+  #new-year .pc-holiday-overlay{min-height:0;align-items:stretch}
+  #new-year .pc-holiday-overlay .pc-holiday-copy{width:100%;padding:27px 20px}
+  #new-year .pc-holiday-overlay .pc-holiday-media img{object-position:center center}
+  #new-year .pc-holiday-overlay::before{background:linear-gradient(180deg,rgba(32,23,18,.85) 0%,rgba(32,23,18,.72) 30%,rgba(32,23,18,.61) 52%,rgba(32,23,18,.87) 100%)}
+  #new-year .pc-holiday-overlay h2{font-size:clamp(27px,6.8vw,37px);margin:12px 0 15px}
+  #new-year .pc-holiday-overlay .pc-holiday-copy>p{font-size:15px;line-height:1.5;margin-bottom:15px}
+  #new-year .pc-holiday-overlay .pc-holiday-price strong{font-size:32px}
+  #new-year .pc-holiday-overlay .pc-actions{margin-top:18px;gap:9px}
+  #new-year .pc-holiday-overlay .pc-holiday-note{font-size:12px;line-height:1.5;margin:16px 0 0}
+}
